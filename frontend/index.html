@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#063B50">
+
+    <title>AAZHI - Fishermen's Digital Companion</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">🌊</span>
+            <div>
+                <h1>AAZHI</h1>
+                <p>Your Sea, Your Stories</p>
+                <span id="connectionStatus"></span>
+            </div>
+        </div>
+
+        <div class="status" id="connectionStatus">
+            <span class="status-dot"></span>
+            <span id="statusText">Online</span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <h2>Vanakkam! வணக்கம்!</h2>
+            <p>Your fishing journey, recorded with just your voice.</p>
+        </section>
+
+        <!-- Language Selection -->
+        <section class="language-section">
+            <label for="language">Choose your language / மொழியைத் தேர்ந்தெடுக்கவும்</label>
+
+            <select id="language">
+                <option value="ta">தமிழ் (Tamil)</option>
+                <option value="en">English</option>
+                <option value="ml">മലയാളം (Malayalam)</option>
+                <option value="te">తెలుగు (Telugu)</option>
+                <option value="kn">ಕನ್ನಡ (Kannada)</option>
+                <option value="hi">हिन्दी (Hindi)</option>
+                <option value="bn">বাংলা (Bengali)</option>
+                <option value="or">ଓଡ଼ିଆ (Odia)</option>
+                <option value="mr">मराठी (Marathi)</option>
+                <option value="gu">ગુજરાતી (Gujarati)</option>
+            </select>
+        </section>
+
+        <!-- Voice Recording Section -->
+        <section class="voice-section">
+            <h2>Record Your Fishing Trip</h2>
+            <p>Tap the button and tell us about your catch and expenses.</p>
+
+            <button class="mic-button" id="micButton" type="button">
+                🎤
+            </button>
+
+            <p class="mic-instruction" id="micInstruction">
+                Tap to start speaking
+            </p>
+
+            <p class="recognized-text" id="recognizedText">
+                Your spoken words will appear here.
+            </p>
+        </section>
+
+        <!-- Confirmation Section -->
+        <section class="confirmation-section" id="confirmationSection" hidden>
+            <h3>Confirm Your Record</h3>
+
+            <div id="recordDetails"></div>
+
+            <div class="confirmation-buttons">
+                <button id="confirmButton" type="button">
+                    ✓ Yes, Save
+                </button>
+
+                <button id="changeButton" type="button">
+                    ✎ Change
+                </button>
+            </div>
+        </section>
+
+        <!-- Quick Navigation -->
+        <section class="features-section">
+            <h2>Explore AAZHI</h2>
+
+            <div class="feature-grid">
+
+                <button class="feature-card" type="button" data-page="dashboard">
+                    <span>📊</span>
+                    <h3>My Earnings</h3>
+                    <p>View your income and fishing history</p>
+                </button>
+
+                <button class="feature-card" type="button" data-page="schemes">
+                    <span>🏛️</span>
+                    <h3>Government Schemes</h3>
+                    <p>Find schemes and application support</p>
+                </button>
+
+                <button class="feature-card" type="button" data-page="seaUpdates">
+                    <span>🌦️</span>
+                    <h3>Sea Updates</h3>
+                    <p>Weather, fish prices and advisories</p>
+                </button>
+
+                <button class="feature-card" type="button" data-page="history">
+                    <span>📋</span>
+                    <h3>My Records</h3>
+                    <p>View your saved fishing trips</p>
+                </button>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>AAZHI – Empowering Fishermen, One Voice at a Time 🌊</p>
+    </footer>
+  <script src="js/api.js"></script>
+
+<script src="js/sea-updates.js"></script>
+
+<script src="js/offline.js"></script>
+
+<script src="js/dashboard.js"></script>
+
+<script src="js/schemes.js"></script>
+
+<script src="js/app.js"></script>
+
+<script src="js/voice.js"></script>
+</body>
+</html>
